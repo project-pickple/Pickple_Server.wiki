@@ -15,7 +15,7 @@ API 명세서
 ## main
 * [`/main/list/:type` - 메인 뷰 조회](메인뷰조회)
 * [`/main/search/:query` - 메인 검색](메인검색)
-* [`/main/search/list` - 검색 인기순 코스 조회](인기순코스조회)
+* [`/main/search/list` - 인기 코스 조회](인기코스조회)
 
 
 ## review
@@ -27,7 +27,7 @@ API 명세서
 ## course
 * [`/course/info` - 코스 정보 조회](코스정보조회)
 * [`/course/like` - 코스 좋아요](코스좋아요)
-* [`/course/edit` - 코스 관리(등록, 수정, 삭제)](코스 관리)
+* [`/course/edit` - 코스 관리(등록, 수정, 삭제)](코스관리)
 * [`/course/tag/search/:query` - 해시태그 검색](해시태그검색)
 
 
