@@ -1,0 +1,51 @@
+Welcome to the Server_Pickple wiki!
+
+API 명세서
+
+## BASE URL : 
+
+* [`완료된 API` - 완료된 API](완료된API)
+
+## user
+* [`/auth/signin` - 로그인](로그인)
+* [`/auth/signup` - 회원가입](회원가입)
+* [`/auth/duplicated/:flag/:input` - 중복확인](중복확인)
+   
+  
+## main
+* [`/main/list/:type` - 메인 뷰 조회](메인뷰조회)
+* [`/main/search/:query` - 메인 검색](메인검색)
+* [`/main/search/list` - 검색 인기순 코스 조회](인기순코스조회)
+
+
+## review
+* [`/review/course` - 코스 후기 작성](코스후기작성)
+* [`/review/place` - 장소 후기 작성](장소후기작성)
+* [`/review/:form` - 후기 조회](후기조회)
+
+
+## course
+* [`/course/info` - 코스 정보 조회](코스정보조회)
+* [`/course/like` - 코스 좋아요](코스좋아요)
+* [`/course/edit` - 코스 관리(등록, 수정, 삭제)](코스 관리)
+* [`/course/tag/search/:query` - 해시태그 검색](해시태그검색)
+
+
+## place
+* [`/place/info` - 장소 조회](장소조회)
+* [`/place/enroll` - 장소 등록](장소등록)
+* [`/place/search/:query` - 장소 검색](장소검색)
+* [`/place/like` - 장소 좋아요](장소좋아요)
+ 
+ 
+## mypage
+* [`/mypage/seoul` - 서울시 소식](서울시소식)
+* [`/mypage/editcourse` - 내가 만든 코스 조회](내가만든코스조회)
+* [`/mypage/likecourse` - 내가 찜한 코스 조회](내가찜한코스조회)
+
+
+## set
+* [`/set/info` - 회원정보 조회](회원정보조회)
+* [`/set/modify/password` - 비밀번호 수정](비밀번호수정)
+* [`/set/modify/nickname` - 닉네임 수정](닉네임수정)
+* [`/set/contact` - 문의하기](문의하기)
