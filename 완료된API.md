@@ -3,3 +3,5 @@
 |  POST  | /auth/signup                                                 |      회원가입                     |
 |  POST  | /auth/signin                                                 |  로그인                    |
 |  POST  | /place/enroll | 장소 등록 |
+|  POST  | /place/like | 장소 좋아요 |
+|  DELETE | /place/like/:placeIdx | 장소 좋아요 취소 |
