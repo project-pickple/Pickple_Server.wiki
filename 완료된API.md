@@ -6,3 +6,4 @@
 |  POST  | /place/like | 장소 좋아요 |
 |  DELETE | /place/like/:placeIdx | 장소 좋아요 취소 |
 | GET | /place/info/:placeIdx | 장소 정보 조회 |
+| GET | /place/search?placeName=키워드 | 장소 검색 |
