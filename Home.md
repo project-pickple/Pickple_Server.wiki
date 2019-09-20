@@ -32,7 +32,7 @@ API 명세서
 
 
 ## place
-* [`/place/info` - 장소 조회](장소조회)
+* [`/place/info` - 장소 정보 조회](장소정보조회)
 * [`/place/enroll` - 장소 등록](장소등록)
 * [`/place/search/:query` - 장소 검색](장소검색)
 * [`/place/like` - 장소 좋아요](장소좋아요)
