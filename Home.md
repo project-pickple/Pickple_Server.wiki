@@ -36,6 +36,7 @@ API 명세서
 * [`/place/enroll` - 장소 등록](장소등록)
 * [`/place/search/:query` - 장소 검색](장소검색)
 * [`/place/like` - 장소 좋아요](장소좋아요)
+* [`/place/like/:placeIdx` - 장소 좋아요 취소](장소좋아요취소)
  
  
 ## mypage
