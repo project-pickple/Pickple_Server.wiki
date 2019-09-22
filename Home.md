@@ -2,7 +2,7 @@ Welcome to the Server_Pickple wiki!
 
 API 명세서
 
-## BASE URL : 
+### BASE URL : 
 
 * [`완료된 API` - 완료된 API](완료된API)
 
