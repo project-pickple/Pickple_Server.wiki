@@ -15,5 +15,7 @@
 | GET | /mypage/seoul | 서울시 소식 조회 |
 | POST | /mypage/seoul | 서울시 소식 등록 - 포스트맨 등록용 |
 
-| GET | /mypage/seoul | 서울시 소식 조회 |
-| GET | /mypage/seoul | 서울시 소식 조회 |
+| GET | /set/info | 회원정보 조회 |
+| PUT | /set/modify/password | 비밀번호 수정 |
+| PUT | /set/modify/nickname | 닉네임 수정 |
+| POST | /set/contact | 이메일 문의 |
