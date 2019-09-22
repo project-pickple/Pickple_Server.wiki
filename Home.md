@@ -10,7 +10,7 @@ API 명세서
 * [`/auth/signin` - 로그인](로그인)
 * [`/auth/signup` - 회원가입](회원가입)
 * [`/auth/duplicated/:flag/:input` - 중복확인](중복확인)
-* [`/auth/finder/:email` - 비밀번호 찾기](비밀번호 찾기)
+* [`/auth/finder/:email` - 비밀번호 찾기](비밀번호찾기)
    
   
 ## main
