@@ -3,18 +3,14 @@
 |  POST  | /auth/signup                                                 |      회원가입                     |
 |  POST  | /auth/signin                                                 |  로그인                    |
 |  GET  | /auth/finder/:email | 비밀번호 찾기 |
-
 |  POST  | /place/enroll | 장소 등록 - 포스트맨 등록용 |
 |  POST  | /place/like | 장소 좋아요 |
 |  DELETE | /place/like/:placeIdx | 장소 좋아요 취소 |
 | GET | /place/info/:placeIdx | 장소 정보 조회 |
 | GET | /place/search?placeName=키워드 | 장소 검색 |
-
 | GET | /course/tagSearch?tagName=키워드 | 해시태그 검색 |
-
 | GET | /mypage/seoul | 서울시 소식 조회 |
 | POST | /mypage/seoul | 서울시 소식 등록 - 포스트맨 등록용 |
-
 | GET | /set/info | 회원정보 조회 |
 | PUT | /set/modify/password | 비밀번호 수정 |
 | PUT | /set/modify/nickname | 닉네임 수정 |
