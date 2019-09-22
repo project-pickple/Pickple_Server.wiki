@@ -50,4 +50,4 @@ API 명세서
 * [`/set/info` - 회원정보 조회](회원정보조회)
 * [`/set/modify/password` - 비밀번호 수정](비밀번호수정)
 * [`/set/modify/nickname` - 닉네임 수정](닉네임수정)
-* [`/set/contact` - 문의하기](문의하기)
+* [`/set/contact` - 이메일 문의](이메일문의)
