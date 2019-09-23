@@ -3,6 +3,9 @@
 |  POST  | /auth/signup                                                 |      회원가입                     |
 |  POST  | /auth/signin                                                 |  로그인                    |
 |  GET  | /auth/finder/:email | 비밀번호 찾기 |
+|  POST  | /review/enroll/course | 코스 리뷰 등록 |
+|  POST  | /review/enroll/place | 장소 리뷰 등록 |
+|  GET  | /review/list/:type | 리뷰 조회 |
 |  POST  | /place/enroll | 장소 등록 - 포스트맨 등록용 |
 |  POST  | /place/like | 장소 좋아요 |
 |  DELETE | /place/like/:placeIdx | 장소 좋아요 취소 |
