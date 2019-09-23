@@ -3,6 +3,8 @@
 |  POST  | /auth/signup                                                 |      회원가입                     |
 |  POST  | /auth/signin                                                 |  로그인                    |
 |  GET  | /auth/finder/:email | 비밀번호 찾기 |
+|  GET  | /main/list/:type | 코스 타입별 조회 |
+|  GET  | /main/order | 인기순 코스 조회 |
 |  POST  | /review/enroll/course | 코스 리뷰 등록 |
 |  POST  | /review/enroll/place | 장소 리뷰 등록 |
 |  GET  | /review/list/:type | 리뷰 조회 |
