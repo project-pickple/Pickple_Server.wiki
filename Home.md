@@ -9,13 +9,13 @@ API 명세서
 ## user
 * [`/auth/signin` - 로그인](로그인)
 * [`/auth/signup` - 회원가입](회원가입)
-* [`/auth/duplicated/:flag/:input` - 중복확인](중복확인)
+* [`/auth/duplicated/:flag/:input` - 중복확인(보류)](중복확인)
 * [`/auth/finder/:email` - 비밀번호 찾기](비밀번호찾기)
    
   
 ## main
 * [`/main/list/:type` - 코스 타입별 조회](코스타입별조회)
-* [`/main/search/:query` - 메인 검색](메인검색)
+* [`/main/search/:query` - 메인 검색(코스필요)](메인검색)
 * [`/main/order` - 인기순 코스 조회](인기순코스조회)
 
 
@@ -27,7 +27,7 @@ API 명세서
 
 ## course
 * [`/course/info` - 코스 정보 조회](코스정보조회)
-* [`/course/like` - 코스 좋아요](코스좋아요)
+* [`/course/like` - 코스 좋아요(코스필요)](코스좋아요)
 * [`/course/edit` - 코스 관리(등록, 수정, 삭제)](코스관리)
 * [`/course/tagSearch?tagName={키워드}` - 해시태그 검색](해시태그검색)
 
@@ -36,7 +36,7 @@ API 명세서
 * [`/place/info/:placeIdx` - 장소 정보 조회](장소정보조회)
 * [`/place/enroll` - 장소 등록](장소등록)
 * [`/place/search?placeName={키워드}` - 장소 검색](장소검색)
-* [`/place/like` - 장소 좋아요](장소좋아요)
+* [`/place/like` - 장소 좋아요(코스필요)](장소좋아요)
 * [`/place/like/:placeIdx` - 장소 좋아요 취소](장소좋아요취소)
  
  
