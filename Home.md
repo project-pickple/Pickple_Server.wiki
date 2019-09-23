@@ -14,7 +14,7 @@ API 명세서
    
   
 ## main
-* [`/main/list/:type` - 메인 뷰 조회](메인뷰조회)
+* [`/main/list/:type` - 코스 타입별 조회](코스타입별조회)
 * [`/main/search/:query` - 메인 검색](메인검색)
 * [`/main/order` - 인기순 코스 조회](인기순코스조회)
 
