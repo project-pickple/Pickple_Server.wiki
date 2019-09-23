@@ -20,8 +20,8 @@ API 명세서
 
 
 ## review
-* [`/review/course` - 코스 후기 작성](코스후기작성)
-* [`/review/place` - 장소 후기 작성](장소후기작성)
+* [`/review/enroll/course` - 코스 후기 작성](코스후기작성)
+* [`/review/enroll/place` - 장소 후기 작성](장소후기작성)
 * [`/review/:form` - 후기 조회](후기조회)
 
 
