@@ -22,7 +22,7 @@ API 명세서
 ## review
 * [`/review/enroll/course` - 코스 리뷰 등록](코스리뷰등록)
 * [`/review/enroll/place` - 장소 리뷰 등록](장소리뷰등록)
-* [`/review/:form` - 리뷰 조회](리뷰조회)
+* [`/review/list/:type` - 리뷰 조회](리뷰조회)
 
 
 ## course
