@@ -28,7 +28,7 @@ API 명세서
 ## course
 * [`/course/info` - 코스 정보 조회](코스정보조회)
 * [`/course/like` - 코스 좋아요(코스필요)](코스좋아요)
-* [`/course/edit` - 코스 관리(등록, 수정, 삭제)](코스관리)
+* [`/course/edit` - 코스 관리 - 등록, 수정, 삭제](코스관리)
 * [`/course/tagSearch?tagName={키워드}` - 해시태그 검색](해시태그검색)
 
 
