@@ -46,6 +46,8 @@ API 명세서
 * [`/mypage/editcourse` - 내가 만든 코스 조회](내가만든코스조회)
 * [`/mypage/likecourse` - 내가 찜한 코스 조회](내가찜한코스조회)
 
+## likePlace
+* [`/likePlace` - 픽플레이스 조회](픽플레이스조회)
 
 ## set
 * [`/set/info` - 회원정보 조회](회원정보조회)
