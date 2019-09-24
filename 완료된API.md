@@ -14,6 +14,8 @@
 | GET | /place/info/:placeIdx | 장소 정보 조회 |
 | GET | /place/search?placeName=키워드 | 장소 검색 |
 | POST | /course/enroll | 코스 등록 |
+| POST | /course/like | 코스 좋아요 |
+| DELETE | /course/like/:courseIdx | 코스 좋아요 취소 |
 | POST | /course/edit | 사용자 코스 생성 |
 | GET | /course/tagSearch?tagName=키워드 | 해시태그 검색 |
 | GET | /mypage/seoul | 서울시 소식 조회 |
