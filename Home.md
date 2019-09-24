@@ -47,8 +47,8 @@ API 명세서
 ## mypage
 * [`/mypage/seoul` - 서울시 소식 조회](서울시소식조회)
 * [`/mypage/seoul` - 서울시 소식 등록](서울시소식등록)
-* [`/mypage/editcourse` - 내가 만든 코스 조회](내가만든코스조회)
-* [`/mypage/likecourse` - 내가 찜한 코스 조회](내가찜한코스조회)
+* [`/mypage/editCourse` - 내가 만든 코스 조회](내가만든코스조회)
+* [`/mypage/likeCourse` - 내가 찜한 코스 조회](내가찜한코스조회)
 * [`/mypage/myReview` - 내가 남긴 리뷰 조회](내가남긴리뷰조회)
 * [`/mypage/likePlace` - 픽플레이스 조회](픽플레이스조회)
 
