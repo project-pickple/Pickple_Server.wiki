@@ -20,7 +20,9 @@
 | GET | /course/tagSearch?tagName=키워드 | 해시태그 검색 |
 | GET | /mypage/seoul | 서울시 소식 조회 |
 | POST | /mypage/seoul | 서울시 소식 등록 - 포스트맨 등록용 |
-| GET | /likePlace | 픽플레이스 조회 |
+| GET | /mypage/editCourse | 내가 만든 코스 조회 |
+| GET | /mypage/likeCourse | 내가 찜한 코스 조회 |
+| GET | /mypage/likePlace | 픽플레이스 조회 |
 | GET | /set/info | 회원정보 조회 |
 | PUT | /set/modify/password | 비밀번호 수정 |
 | PUT | /set/modify/nickname | 닉네임 수정 |
