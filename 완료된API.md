@@ -13,6 +13,7 @@
 |  DELETE | /place/like/:placeIdx | 장소 좋아요 취소 |
 | GET | /place/info/:placeIdx | 장소 정보 조회 |
 | GET | /place/search?placeName=키워드 | 장소 검색 |
+| GET | /course/info/:courseIdx | 코스 정보 조회 |
 | POST | /course/enroll | 코스 등록 |
 | POST | /course/like | 코스 좋아요 |
 | DELETE | /course/like/:courseIdx | 코스 좋아요 취소 |
