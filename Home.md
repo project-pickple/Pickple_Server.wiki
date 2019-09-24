@@ -27,7 +27,8 @@ API 명세서
 
 ## course 미완성
 * [`/course/info` - 코스 정보 조회](코스정보조회)
-* [`/course/like` - 코스 좋아요(코스필요)](코스좋아요)
+* [`/course/like` - 코스 좋아요](코스좋아요)
+* [`/course/like/:courseIdx` - 코스 좋아요 취소](코스좋아요취소)
 * [`/course/edit` - 사용자 코스 생성](사용자코스생성)
 * [`/course/edit` - 사용자 코스 수정](사용자코스수정)
 * [`/course/edit/:courseIdx` - 사용자 코스 삭제](사용자코스삭제)
