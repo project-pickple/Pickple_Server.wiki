@@ -40,7 +40,7 @@ API 명세서
 * [`/place/info/:placeIdx` - 장소 정보 조회](장소정보조회)
 * [`/place/enroll` - 장소 등록](장소등록)
 * [`/place/search?placeName={키워드}` - 장소 검색](장소검색)
-* [`/place/like` - 장소 좋아요(코스필요)](장소좋아요)
+* [`/place/like` - 장소 좋아요](장소좋아요)
 * [`/place/like/:placeIdx` - 장소 좋아요 취소](장소좋아요취소)
  
  
