@@ -28,7 +28,9 @@ API 명세서
 ## course 미완성
 * [`/course/info` - 코스 정보 조회](코스정보조회)
 * [`/course/like` - 코스 좋아요(코스필요)](코스좋아요)
-* [`/course/edit` - 커스텀 코스 관리 - 생성, 수정, 삭제](코스관리)
+* [`/course/edit` - 커스텀 코스 생성](커스텀코스생성)
+* [`/course/edit` - 커스텀 코스 수정](커스텀코스수정)
+* [`/course/edit/:courseIdx` - 커스텀 코스 삭제](커스텀코스삭제)
 * [`/course/enroll` - 코스 등록(포스트맨 용)](코스등록)
 * [`/course/tagSearch?tagName={키워드}` - 해시태그 검색](해시태그검색)
 
