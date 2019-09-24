@@ -15,7 +15,7 @@ API 명세서
   
 ## main
 * [`/main/list/:type` - 코스 타입별 조회](코스타입별조회)
-* [`/main/search/:query` - 메인 검색(코스필요)](메인검색)
+* [`/main/search/:query` - 메인 검색](메인검색)
 * [`/main/order` - 인기순 코스 조회](인기순코스조회)
 
 
@@ -31,13 +31,13 @@ API 명세서
 * [`/course/like/:courseIdx` - 코스 좋아요 취소](코스좋아요취소)
 * [`/course/edit` - 사용자 코스 생성](사용자코스생성)
 * [`/course/edit/:courseIdx` - 사용자 코스 삭제](사용자코스삭제)
-* [`/course/enroll` - 코스 등록(포스트맨용)](코스등록)
+* [`/course/enroll` - 코스 등록(포스트맨)](코스등록)
 * [`/course/tagSearch?tagName={키워드}` - 해시태그 검색](해시태그검색)
 
 
 ## place
 * [`/place/info/:placeIdx` - 장소 정보 조회](장소정보조회)
-* [`/place/enroll` - 장소 등록(포스트맨용)](장소등록)
+* [`/place/enroll` - 장소 등록(포스트맨)](장소등록)
 * [`/place/search?placeName={키워드}` - 장소 검색](장소검색)
 * [`/place/like` - 장소 좋아요](장소좋아요)
 * [`/place/like/:placeIdx` - 장소 좋아요 취소](장소좋아요취소)
@@ -45,7 +45,7 @@ API 명세서
  
 ## mypage
 * [`/mypage/seoul` - 서울시 소식 조회](서울시소식조회)
-* [`/mypage/seoul` - 서울시 소식 등록(포스트맨용)](서울시소식등록)
+* [`/mypage/seoul` - 서울시 소식 등록(포스트맨)](서울시소식등록)
 * [`/mypage/editCourse` - 내가 만든 코스 조회](내가만든코스조회)
 * [`/mypage/likeCourse` - 내가 찜한 코스 조회](내가찜한코스조회)
 * [`/mypage/myReview` - 내가 남긴 리뷰 조회](내가남긴리뷰조회)
