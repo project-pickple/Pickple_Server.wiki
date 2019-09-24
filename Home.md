@@ -25,8 +25,8 @@ API 명세서
 * [`/review/list/:type` - 리뷰 조회](리뷰조회)
 
 
-## course 미완성
-* [`/course/info` - 코스 정보 조회](코스정보조회)
+## course
+* [`/course/info/:courseIdx` - 코스 정보 조회](코스정보조회)
 * [`/course/like` - 코스 좋아요](코스좋아요)
 * [`/course/like/:courseIdx` - 코스 좋아요 취소](코스좋아요취소)
 * [`/course/edit` - 사용자 코스 생성](사용자코스생성)
