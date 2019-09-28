@@ -31,7 +31,7 @@ API 명세서
 * [`/course/like/:courseIdx` - 코스 좋아요 취소](코스좋아요취소)
 * [`/course/edit` - 사용자 코스 생성](사용자코스생성)
 * [`/course/edit/:courseIdx` - 사용자 코스 삭제](사용자코스삭제)
-* [`/course/enroll` - 기본 코스 등록(포스트맨)](기본코스등록)
+* [`/course/enroll` - 기본 코스 등록(포스트맨)](코스등록)
 * [`/course/tagSearch?tagName={키워드}` - 해시태그 검색](해시태그검색)
 
 
